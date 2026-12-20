@@ -1,0 +1,80 @@
+# The Last Inch — grey frames, blue tracks, patina signals, afterimage focus.
+# Authored btop override; source colors live in the-last-inch-base24.yaml
+# and its colors.toml mirror. No global btop settings are required.
+# Every gradient stop is a canonical palette color; empty mids use btop's
+# native two-stop interpolation, not extra hand-authored palette shades.
+
+# Chamber ground and limewash reading ink.
+theme[main_bg]="#1B171D"
+theme[main_fg]="#DCD5C6"
+theme[inactive_fg]="#908993"
+theme[graph_text]="#E7E0CE"
+# Blue tracks retain Fresco Shadow's OKLab lightness with Pendulum Edge's
+# chroma/hue: visible steel blue, kept quieter than the live data.
+theme[meter_bg]="#1D3642"
+
+# Afterimage is the primary accent. Selected rows invert to dark chamber ink.
+theme[title]="#C6DAA1"
+theme[hi_fg]="#C6DAA1"
+theme[selected_bg]="#C6DAA1"
+theme[selected_fg]="#1B171D"
+theme[proc_misc]="#C6DAA1"
+
+# Every frame, nested box, and divider uses the same Faded Inscription grey.
+theme[cpu_box]="#908993"
+theme[mem_box]="#908993"
+theme[net_box]="#908993"
+theme[proc_box]="#908993"
+theme[div_line]="#908993"
+
+# CPU load: healthy patina -> warning ochre -> high-load coral.
+# Closing Walls is the bright error red, preserving increasing lightness.
+theme[cpu_start]="#609682"
+theme[cpu_mid]="#A89772"
+theme[cpu_end]="#E88C75"
+
+# Free/available capacity is healthy, not a warning: Verdigris -> Verdigris Bloom.
+# The yellow-green Afterimage accent stays reserved for focus and selection.
+theme[free_start]="#609682"
+theme[free_mid]=""
+theme[free_end]="#7BB29D"
+theme[available_start]="#609682"
+theme[available_mid]=""
+theme[available_end]="#7BB29D"
+
+# Cached memory: the actual Blade Steel -> Pendulum Edge palette pair.
+theme[cached_start]="#799FB2"
+theme[cached_mid]=""
+theme[cached_end]="#AFCCDB"
+
+# Used memory/disk space follows the same healthy -> warning -> high-use scale.
+theme[used_start]="#609682"
+theme[used_mid]="#A89772"
+theme[used_end]="#E88C75"
+
+# Network direction: steel-blue download, patina-green upload; neither signals heat.
+theme[download_start]="#799FB2"
+theme[download_mid]=""
+theme[download_end]="#AFCCDB"
+theme[upload_start]="#609682"
+theme[upload_mid]=""
+theme[upload_end]="#7BB29D"
+
+# Process usage uses the load scale; all three text stops remain readable.
+theme[process_start]="#609682"
+theme[process_mid]="#A89772"
+theme[process_end]="#E88C75"
+
+# Temperature: Verdigris -> Plaster Ochre -> Closing Walls.
+theme[temp_start]="#609682"
+theme[temp_mid]="#A89772"
+theme[temp_end]="#E88C75"
+
+# Pause/follow banner and row roles for btop 1.4.7+.
+# All three banners use dark text, including when pause and follow overlap.
+theme[proc_pause_bg]="#A89772"
+theme[proc_follow_bg]="#AFCCDB"
+theme[proc_banner_bg]="#C6DAA1"
+theme[proc_banner_fg]="#1B171D"
+theme[followed_bg]="#382E3D"
+theme[followed_fg]="#C6DAA1"

@@ -1,0 +1,71 @@
+# The Last Inch · the chamber inks
+mode = "dark"
+
+accent = "#C6DAA1"
+cursor = "#F0EAD7"
+selection = "#382E3D"
+selection_foreground = "#1B171D"
+selection_background = "#C6DAA1"
+active_border_color = "#C6DAA1"
+active_tab_background = "#C6DAA1"
+# The final stop catches only the corner of the plate.
+hyprland_active_border = "rgba(c6daa1ff) rgba(c6daa1ff) rgba(f0ead7ff) rgba(afccdbff) rgba(799fb2ff) rgba(a7af7eff) rgba(a7af7eff) rgba(c77667ff) 37deg"
+hyprland_inactive_border = "rgba(90899388)"
+muted = "#908993"
+
+background = "#1B171D"
+dark_background = "#141216"
+darker_background = "#0F0D11"
+lighter_background = "#28212C"
+
+foreground = "#DCD5C6"
+dark_foreground = "#B0A9A7"
+light_foreground = "#E7E0CE"
+bright_foreground = "#F0EAD7"
+
+# Chamber inks: slots by role, not by hue name. Blue prints fresco, magenta
+# prints steel; no mauve. Heat stays reserved for warnings and errors.
+red = "#C77667"     # base08 Heated Iron    errors, deletions
+orange = "#8D8834"  # base09 Old Bronze     numbers, constants
+yellow = "#A89772"  # base0A Plaster Ochre  warnings, modified, types
+green = "#609682"   # base0B Verdigris      success, additions, strings
+cyan = "#C1A18F"    # base0C Raw Plaster    links, hints, parameters
+blue = "#A7AF7E"    # base0D Olive Fresco   directories, paths, functions
+magenta = "#799FB2" # base0E Blade Steel    keywords, branches
+brown = "#967F74"   # base0F Dried Mortar
+
+bright_red = "#E88C75"     # base12 Closing Walls
+bright_yellow = "#C4B28D"  # base13 Ochre Dust
+bright_green = "#7BB29D"   # base14 Verdigris Bloom
+bright_cyan = "#EDC4AA"    # base15 Plaster Glare
+bright_blue = "#C6DAA1"    # base16 Afterimage
+bright_magenta = "#AFCCDB" # base17 Pendulum Edge
+
+# ANSI mirror for consumers that read color0-color15. Keep in step with the
+# semantic keys above.
+color0 = "#1B171D"
+color1 = "#C77667"
+color2 = "#609682"
+color3 = "#A89772"
+color4 = "#A7AF7E"
+color5 = "#799FB2"
+color6 = "#C1A18F"
+color7 = "#DCD5C6"
+color8 = "#908993"
+color9 = "#E88C75"
+color10 = "#7BB29D"
+color11 = "#C4B28D"
+color12 = "#C6DAA1"
+color13 = "#AFCCDB"
+color14 = "#EDC4AA"
+color15 = "#F0EAD7"
+
+# Compact aliases for tools that read the palette directly.
+bg = "#1B171D"
+dark_bg = "#141216"
+darker_bg = "#0F0D11"
+lighter_bg = "#28212C"
+fg = "#DCD5C6"
+dark_fg = "#B0A9A7"
+light_fg = "#E7E0CE"
+bright_fg = "#F0EAD7"

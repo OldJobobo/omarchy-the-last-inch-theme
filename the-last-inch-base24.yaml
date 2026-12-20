@@ -1,0 +1,36 @@
+system: "base24"
+name: "The Last Inch"
+slug: "the-last-inch"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- damp fresco / chamber ramp ---
+  base00: "#1B171D" # Chamber Black     - default background
+  base01: "#28212C" # Raised Stone      - lighter background
+  base02: "#382E3D" # Fresco Shadow     - selection background
+  base03: "#908993" # Faded Inscription - comments / muted text
+  base04: "#B0A9A7" # Worn Lettering    - dark foreground
+  base05: "#DCD5C6" # Limewash          - default foreground
+  base06: "#E7E0CE" # Plaster Dust      - light foreground
+  base07: "#F0EAD7" # Last Light        - brightest foreground
+
+  # --- chamber inks ---
+  base08: "#C77667" # Heated Iron       - red: errors, deletions
+  base09: "#8D8834" # Old Bronze        - orange slot: numbers, constants
+  base0A: "#A89772" # Plaster Ochre     - yellow: warnings, modified, types
+  base0B: "#609682" # Verdigris         - green: success, additions, strings
+  base0C: "#C1A18F" # Raw Plaster       - cyan: links, hints, parameters
+  base0D: "#A7AF7E" # Olive Fresco      - blue: directories, paths, functions
+  base0E: "#799FB2" # Blade Steel       - magenta: keywords, branches
+  base0F: "#967F74" # Dried Mortar      - brown / special
+
+  # --- base24 extension ---
+  base10: "#141216" # Well Mouth        - darker background
+  base11: "#0F0D11" # Pit Below         - darkest background
+  base12: "#E88C75" # Closing Walls     - bright red
+  base13: "#C4B28D" # Ochre Dust        - bright yellow
+  base14: "#7BB29D" # Verdigris Bloom   - bright green
+  base15: "#EDC4AA" # Plaster Glare     - bright cyan
+  base16: "#C6DAA1" # Afterimage        - bright blue / focus accent
+  base17: "#AFCCDB" # Pendulum Edge     - bright magenta

@@ -1,0 +1,25 @@
+# Local palette checkpoints: preserve on disk, do not publish accidentally.
+.*.before-*.toml
+.*.before-*.yaml
+.colors.before-*
+.the-last-inch-base24.before-*
+
+# Temporary isolated verification and Python bytecode.
+.release-audit-*/
+__pycache__/
+*.pyc
+
+# Private workshop and temporary desktop captures.
+.work/
+frameshot.toml
+.frameshot-capture.*/
+
+# Local builds, caches and editor leftovers.
+/build/
+/dist/
+.pytest_cache/
+.DS_Store
+*.tmp
+*.bak
+*.swp
+*~
